@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+   <Mod id="a1b2c3d4-e5f6-7890-1234-56789abcdef0" version="1">
+     <Properties>
+       <Name>Kol Combat</Name>
+       <Description>Уменьшает влияние разницы в боевой мощи на урон.</Description>
+       <Teaser>Плавный расчет урона в бою</Teaser>
+       <Authors>Kol</Authors>
+       <CompatibleVersions>1.2,2.0</CompatibleVersions>
+     </Properties>
+     <InGameActions>
+       <UpdateDatabase id="SmoothCombatDB">
+         <File>Combat.sql</File>
+       </UpdateDatabase>
+     </InGameActions>
+     <Files>
+       <File>Combat.sql</File>
+     </Files>
+   </Mod>
