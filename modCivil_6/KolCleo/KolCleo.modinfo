@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="b2c3d4e5-f6a7-8901-2345-6789abcdef01" version="1">
+  <Properties>
+    <Name>Kol Cleopatra</Name>
+    <Description>Сфинксы Клеопатры приносят +10 науки.</Description>
+    <Teaser>+10 науки от Сфинксов для Клеопатры</Teaser>
+    <Authors>Kol</Authors>
+    <CompatibleVersions>1.2,2.0</CompatibleVersions>
+  </Properties>
+  <InGameActions>
+    <UpdateDatabase id="CleoScienceDB">
+      <File>CleoSphinx.sql</File>
+    </UpdateDatabase>
+  </InGameActions>
+  <Files>
+    <File>CleoSphinx.sql</File>
+  </Files>
+</Mod>
